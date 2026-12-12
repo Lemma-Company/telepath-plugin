@@ -1,7 +1,7 @@
 {
   "name": "lemma-telepath",
   "displayName": "Telepath",
-  "version": "1.2.7",
+  "version": "1.2.8",
   "description": "Your Telegram, inside Claude. Catch up on conversations, search archived messages, read files and voice transcripts, and draft replies. Includes guided connection setup. Sending requires your authorization and Telegram permissions.",
   "author": {
     "name": "Lemma",
@@ -18,7 +18,7 @@
     "transcription",
     "inbox"
   ],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://telepath.lemma.company/start",
   "supportUrl": "https://telepath.lemma.company/support",
   "privacyPolicyUrl": "https://telepath.lemma.company/privacy",

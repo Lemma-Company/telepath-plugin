@@ -1,6 +1,6 @@
 # Telepath
 
-![Telepath logo](assets/logo.png)
+![Telepath logo](.claude-plugin/icon.png)
 
 Your Telegram, inside Claude. Catch up on conversations, find a message or
 shared document, read available voice transcripts, and draft a reply using
@@ -49,9 +49,10 @@ active. A newly connected archive can be empty until messages arrive. Signing
 in alone does not connect private chats or import history.
 
 Importing older history is optional and can be done later from a computer.
-Send `/import` to [@lemma_telepath_bot](https://t.me/lemma_telepath_bot) for an
-upload link, then upload a Telegram Desktop JSON export without media. Imported
-history includes text and message details; exported media files are not uploaded.
+Send `/import` to [@lemma_telepath_bot](https://t.me/lemma_telepath_bot) and choose
+the export guide or the option for a file you already have. Export JSON without
+media in Telegram Desktop. Use the private upload link to preview the chats,
+then confirm what you want to import. Keep the link private.
 
 Add the bot to a group to archive new messages it has permission to receive.
 Connect channels through the bot; channel actions require the appropriate
@@ -77,6 +78,9 @@ is currently permitted.
 
 ## Troubleshooting
 
+- **Only some tools are missing:** keep your existing connection and refresh
+  the tool list in the affected conversation once. If needed, compare the
+  available tools in a fresh chat. A new chat has its own context.
 - **Missing tools, Unknown tool, or authentication errors:** use the
   `connect-telegram` skill to check connector access. These errors alone do not
   prove that Telegram is disconnected or that the archive is empty.

@@ -16,6 +16,6 @@
     "transcription",
     "inbox"
   ],
-  "logo": "../assets/logo.png",
+  "logo": "../.claude-plugin/icon.png",
   "mcpServers": "../mcp.json"
 }

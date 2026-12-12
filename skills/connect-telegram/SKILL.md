@@ -23,6 +23,11 @@ host; do not invent names or namespace prefixes or repeat an unavailable call.
 The error alone says nothing about whether Telegram is connected or the archive
 is empty. If sign-in status is unknown, ask whether it was completed.
 
+If other Telepath tools work, preserve the current connection. Suggest refreshing
+the tool list once in the affected conversation. A fresh chat can help compare
+tool availability. Keep private context and pending requests in the original
+chat. Do not retry a write just because a tool became visible.
+
 For a missing connector or incomplete sign-in, give the appropriate path:
 
 - **Claude apps and Cowork with the plugin:** open **Customize → Plugins →
@@ -76,9 +81,11 @@ a prerequisite for following the direct steps.
 
 If Telegram is already connected, preserve the connection. New messages from
 selected chats are archived while it is active; older history does not appear
-automatically. Import is optional and can be done later from a computer: send
-`/import` to the bot for an upload link, then upload a Telegram Desktop JSON
-export without media. Do not require importing or reconnecting to start using
+automatically. For optional history import, send `/import` to the bot to see
+the export guide or choose the ready-file option. Use a Telegram Desktop JSON
+export without media. Open the private upload link, review the preview, and
+confirm the selection. Never ask for the private link or export in chat.
+Do not require importing or reconnecting to start using
 new messages. Discuss groups or channels only when relevant: groups need the
 bot with message access, and channels need connection and authorization through
 the bot.
